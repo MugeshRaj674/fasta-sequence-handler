@@ -1,0 +1,4 @@
+seq_id,description,length,gc_percent,count_A,pct_A,count_T,pct_T,count_U,pct_U,count_G,pct_G,count_C,pct_C,count_other,pct_other
+ENST00000362526.1,Homo sapiens 5S ribosomal RNA (RNA5S5),119,60.5,22,18.49,25,21.01,0,0.0,39,32.77,33,27.73,0,0.0
+RDBECOLIGNC02512,Escherichia coli K-12 5S ribosomal RNA (rrfG),120,64.17,23,19.17,20,16.67,0,0.0,41,34.17,36,30.0,0,0.0
+RF00001_YEAST,Saccharomyces cerevisiae S288C 5S ribosomal RNA (RDN5-1),121,52.07,30,24.79,28,23.14,0,0.0,33,27.27,30,24.79,0,0.0
